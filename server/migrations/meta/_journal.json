@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1753183577865,
+      "tag": "0000_military_screwball",
+      "breakpoints": false
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1753260830480,
+      "tag": "0001_stormy_energizer",
+      "breakpoints": false
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1753261595591,
+      "tag": "0002_rare_doctor_strange",
+      "breakpoints": false
+    }
+  ]
+}

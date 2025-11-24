@@ -1,0 +1,23 @@
+# Ignore everything recursively
+*
+
+# but not those
+!*.ts
+!*.tsx
+!*.d.ts
+!*.d.tsx
+
+!*.html
+!*.css
+!*.js
+!*.json
+
+# ignore temporary, experiments, generated and third part stuff
+.vscode/**
+node_modules/**
+public/**
+# src/generated/**
+src/routeTree.gen.ts
+
+# Check subdirectories too
+!*/

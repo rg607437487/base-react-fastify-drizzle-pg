@@ -1,0 +1,30 @@
+@url = http://localhost:7070/api
+@unique = {{$timestamp}}
+
+
+### List
+GET {{ url }}/product HTTP/1.1
+
+
+### Create
+# @name create
+POST {{ url }}/product HTTP/1.1
+content-type: application/json
+
+{
+	"name": "TEST name {{unique}}",
+	"description": "TEST Description",
+	"price": "99.90"
+}
+
+
+### created id
+@id = {{ create.response.body.$.data.id }}
+
+
+### Read
+GET {{ url }}/product/{{ id }} HTTP/1.1
+
+
+### Delete
+DELETE {{ url }}/product/{{ id }} HTTP/1.1

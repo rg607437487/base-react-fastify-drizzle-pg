@@ -1,0 +1,15 @@
+# Ignore everything recursively
+*
+
+# but not the .ts, .d.ts
+!*.ts
+!*.d.ts
+
+# ignore temporary, experiments and third part stuff
+.vscode/**
+node_modules/**
+dist/**
+migrations/**
+
+# Check subdirectories too
+!*/
